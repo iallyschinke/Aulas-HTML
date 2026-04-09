@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Curso HTML5 - página Institucional</title>
+  </head>
+  <body>
+    <header>
+      <h1>Curso HTML5</h1>
+
+      <p>
+        Aprenda a estrutura páginas web com semântica, acessibilidade e boas
+        práticas.
+      </p>
+      <nav>
+        <ul>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#grade">Grade</a></li>
+          <li><a href="#matricula">Matrícula</a></li>
+        </ul>
+      </nav>
+    </header>
+    <main>
+      <section id="sobre">
+        <h2>Sobre o Curso</h2>
+        <p>Este curso apresenta fundamentos do HTML5.</p>
+        <img
+          src="https://al.senac.br/common/img/global/custom/logo.svg"
+          alt="logo do Senac Fercomercio"
+        />
+      </section>
+      <section><h1>Grade de Curso</h1></section>
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">módulo</th>
+            <th scope="col">carga horária</th>
+            <th scope="col">status</th>
+          </tr>
+        </thead>
+      </table>
+    </main>
+    <section id="matrícula">
+        <form action="">
+            <label for="nome">Nome</label>
+            <input
+            type="nome"
+            id="nome"
+            placeholder="Digite seu nome"
+            required 
+            />
+            <br />
+            <label for="email">E-mail</label>
+            <input 
+            type="email"
+            id="email"
+            placeholder="Digite seu email"
+            required
+            />
+
+        </form>
+        </thead>
+      </table>
+    </section>
+    <section id="matricula">
+        <form action="#" method="post">
+        <input type="checkbox" name="manha" id="manha">
+        <label for="manha">Manhã</label>
+        <input type="checkbox" name="tarde" id="tarde">
+        <label for="tarde">Tarde</label>
+        <input type="checkbox" name="noite" id="noite">
+        <label for="noite">Noite</label>
+        <p>
+        <input type="radio" id="presencial" name="presencial">
+        <label for="presencial">Presencial</label><br>
+        <input type="radio" name="ead" id="ead">
+        <label for="ead">EAD</label>
+        </p>
+        <p>
+            <input type="checkbox" name="termos" id="termos" required>
+            <label for="termos">Li e aceito os termos do contrato</label> <br />
+            <button type="submit">Enviar</button>
+            <button type="reset">Limpar</button>
+        </p>
+        <p>
+          <footer>
+      <p>&copy; 2026 Ially Schinke. All rights reserved</p>
+      <nav>
+        <a href="#inicio">Início</a> | <a href="#sobre nos">Sobre nós</a> |
+        <a href="#serviços">Serviços</a> | <a href="contatos">Contatos</a>
+        </p>
+        </form> 
+    </section> 
+  </body>
+</html>
